@@ -1,6 +1,8 @@
 #pragma once
 
 #include <iostream>
+#include <cstdlib> // For rand() and srand()
+#include <ctime>
 
 template <typename T>
 class Array

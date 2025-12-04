@@ -2,11 +2,11 @@
 
 #include <iostream>
 
-template <typename T, int length, void (*f)(T &element)>
-void	iter(T *array)
+template <typename T>
+void	iter(T *array, const int length, void (*f)(T &element))
 {
 	if (!array || length <= 0)
 		return;
-	for (size_t i = 0; i < length; i++)
+	for (int i = 0; i < length; i++)
 		f(array[i]);
 }
